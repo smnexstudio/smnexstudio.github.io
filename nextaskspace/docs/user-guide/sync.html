@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="docs-root" content="..">
+  <meta name="description" content="Keep your own computers in step over the same network with NexTaskSpace Sync: pairing with a one-time code, what syncs, how edits merge, security and troubleshooting.">
+  <!-- seo -->
+  <link rel="canonical" href="https://smnexstudio.github.io/nextaskspace/docs/user-guide/sync.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#F5F6F8">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SM NexStudio">
+  <meta property="og:title" content="Sync between your computers — NexTaskSpace Documentation">
+  <meta property="og:description" content="Keep your own computers in step over the same network with NexTaskSpace Sync: pairing with a one-time code, what syncs, how edits merge, security and troubleshooting.">
+  <meta property="og:url" content="https://smnexstudio.github.io/nextaskspace/docs/user-guide/sync.html">
+  <meta property="og:image" content="https://smnexstudio.github.io/nextaskspace/docs/assets/images/screens/today.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="The NexTaskSpace Today screen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sync between your computers — NexTaskSpace Documentation">
+  <meta name="twitter:description" content="Keep your own computers in step over the same network with NexTaskSpace Sync: pairing with a one-time code, what syncs, how edits merge, security and troubleshooting.">
+  <meta name="twitter:image" content="https://smnexstudio.github.io/nextaskspace/docs/assets/images/screens/today.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Sync between your computers","description":"Keep your own computers in step over the same network with NexTaskSpace Sync: pairing with a one-time code, what syncs, how edits merge, security and troubleshooting.","url":"https://smnexstudio.github.io/nextaskspace/docs/user-guide/sync.html","inLanguage":"en","image":"https://smnexstudio.github.io/nextaskspace/docs/assets/images/screens/today.png","isPartOf":{"@id":"https://smnexstudio.github.io/nextaskspace/docs/#website"},"about":{"@type":"SoftwareApplication","name":"NexTaskSpace"},"publisher":{"@type":"Organization","name":"SM NexStudio","url":"https://smnexstudio.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NexTaskSpace","item":"https://smnexstudio.github.io/nextaskspace/docs/"},{"@type":"ListItem","position":2,"name":"Data, Backups and Sync"},{"@type":"ListItem","position":3,"name":"Sync","item":"https://smnexstudio.github.io/nextaskspace/docs/user-guide/sync.html"}]}]}</script>
+  <!-- /seo -->
+  <title>Sync between your computers — NexTaskSpace Documentation</title>
+  <link rel="icon" type="image/png" href="../assets/images/favicon-32.png">
+  <link rel="stylesheet" href="../assets/css/docs.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-bar">
+    <div class="bar-in">
+      <button type="button" id="menu-toggle" class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <a class="brand" href="https://smnexstudio.github.io/index.html" aria-label="SM NexStudio home"><img src="../assets/images/smnexstudio.svg" alt="" width="32" height="32"><span>SM NexStudio</span></a>
+      <span class="bar-slash" aria-hidden="true">/</span>
+      <a class="bar-docs" href="../index.html">Docs</a>
+      <button type="button" id="search-trigger" class="search-trigger" aria-label="Search NexTaskSpace docs">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span>Search NexTaskSpace docs</span>
+      </button>
+      <nav class="bar-links" aria-label="Site">
+        <a href="https://smnexstudio.github.io/index.html#apps">Apps</a>
+        <a href="https://smnexstudio.github.io/index.html#privacy">Privacy</a>
+        <a class="gh-btn" href="https://github.com/smnexstudio" aria-label="SM NexStudio on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg><span>GitHub</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-band" aria-labelledby="page-title">
+    <div class="band-in">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a class="crumb-app" href="../index.html"><img src="../assets/images/app-icon.png" alt="" width="22" height="22">NexTaskSpace</a>
+        <span>›</span>
+        <span>Data, Backups and Sync</span>
+        <span>›</span>
+        <span aria-current="page">Sync</span>
+      </nav>
+      <h1 id="page-title">Sync between your computers</h1>
+      <p class="page-lead">Sync keeps two or more of your own computers in step over the same home or office network. There is no account and no cloud: changes go directly from one computer to the other, encrypted.</p>
+    </div>
+  </section>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Documentation navigation">
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Introduction</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../index.html">Documentation home</a></li>
+        <li><a class="nav-link" href="../getting-started/index.html">What is NexTaskSpace?</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Getting Started</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../getting-started/installation.html">Installation</a></li>
+        <li><a class="nav-link" href="../getting-started/first-launch.html">First launch</a></li>
+        <li><a class="nav-link" href="../getting-started/initial-setup.html">Recommended setup</a></li>
+        <li><a class="nav-link" href="../getting-started/quick-start.html">Quick start</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Core Concepts</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../user-guide/index.html">Tour of the window</a></li>
+        <li><a class="nav-link" href="../user-guide/task-lifecycle.html">Statuses</a></li>
+        <li><a class="nav-link" href="../user-guide/labels-priorities.html">Labels, priorities and types</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Projects and Tasks</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../user-guide/projects.html">Projects</a></li>
+        <li><a class="nav-link" href="../user-guide/tasks.html">Tasks</a></li>
+        <li><a class="nav-link" href="../user-guide/epics-releases.html">Epics and releases</a></li>
+        <li><a class="nav-link" href="../user-guide/backlog.html">Backlog and lists</a></li>
+        <li><a class="nav-link" href="../user-guide/search-filters.html">Search and filters</a></li>
+        <li><a class="nav-link" href="../user-guide/history.html">History</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Daily Work</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../user-guide/today.html">Today</a></li>
+        <li><a class="nav-link" href="../user-guide/boards.html">Boards</a></li>
+        <li><a class="nav-link" href="../user-guide/triage.html">Quick capture and Inbox</a></li>
+        <li><a class="nav-link" href="../user-guide/notes.html">Notes</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="true">
+      <button type="button" class="nav-group-btn" aria-expanded="true">
+        <span>Data, Backups and Sync</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../advanced/index.html">Your data</a></li>
+        <li><a class="nav-link" href="../advanced/backup-restore.html">Backups and restore</a></li>
+        <li><a class="nav-link" href="../advanced/data-management.html">Export and import</a></li>
+        <li><a class="nav-link active" href="../user-guide/sync.html">Sync</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Settings</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../user-guide/settings.html">Settings overview</a></li>
+        <li><a class="nav-link" href="../advanced/customization.html">Limits</a></li>
+        <li><a class="nav-link" href="../advanced/keyboard-shortcuts.html">Change shortcuts</a></li>
+        <li><a class="nav-link" href="../advanced/automation.html">Automation</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Command Line</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../cli/index.html">Overview</a></li>
+        <li><a class="nav-link" href="../cli/installation.html">Setup</a></li>
+        <li><a class="nav-link" href="../cli/task-management.html">Everyday examples</a></li>
+        <li><a class="nav-link" href="../cli/commands.html">Command reference</a></li>
+        <li><a class="nav-link" href="../cli/json-output.html">JSON output</a></li>
+        <li><a class="nav-link" href="../cli/scripting.html">Scripting</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>AI Agents</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../integrations/index.html">Overview</a></li>
+        <li><a class="nav-link" href="../integrations/ai-agents.html">How agents work</a></li>
+        <li><a class="nav-link" href="../integrations/claude-code.html">Claude Code</a></li>
+        <li><a class="nav-link" href="../integrations/openai-codex.html">Codex and AGENTS.md</a></li>
+        <li><a class="nav-link" href="../integrations/gemini-cli.html">Gemini CLI and Qwen Code</a></li>
+        <li><a class="nav-link" href="../integrations/cursor-and-editors.html">Cursor, Copilot and others</a></li>
+        <li><a class="nav-link" href="../integrations/agent-skills.html">The agent skill</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Troubleshooting</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../troubleshooting/index.html">Overview</a></li>
+        <li><a class="nav-link" href="../troubleshooting/installation-issues.html">Install and startup</a></li>
+        <li><a class="nav-link" href="../troubleshooting/common-errors.html">Messages in the app</a></li>
+        <li><a class="nav-link" href="../troubleshooting/database-issues.html">Data and restore</a></li>
+        <li><a class="nav-link" href="../troubleshooting/cli-issues.html">Command line</a></li>
+        <li><a class="nav-link" href="../troubleshooting/ai-agent-issues.html">AI agents</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>FAQ</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../faq/index.html">Frequently asked questions</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Reference</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../reference/index.html">Overview</a></li>
+        <li><a class="nav-link" href="../reference/configuration.html">Settings reference</a></li>
+        <li><a class="nav-link" href="../reference/keyboard-shortcuts.html">Keyboard shortcuts</a></li>
+        <li><a class="nav-link" href="../reference/terminology.html">Glossary</a></li>
+        <li><a class="nav-link" href="../reference/system-requirements.html">System requirements</a></li>
+      </ul>
+    </div>
+    </aside>
+
+    <main id="main-content" class="docs-main">
+      <article>
+<div class="callout info" role="note">
+  <span class="callout-title">Off until you turn it on</span>
+  <p>While Sync is off, NexTaskSpace makes no network calls and listens on no port. Sync works only between devices you pair, and only on private networks (home or office). Nothing goes to the internet.</p>
+</div>
+
+<figure class="shot">
+  <a href="../assets/images/screens/settings-sync.png"><img src="../assets/images/screens/settings-sync.png" alt="Settings, Sync tab with two paired devices" width="1280" height="800" loading="lazy"></a>
+  <figcaption>Settings › Sync: this computer, the paired devices and the last sync.</figcaption>
+</figure>
+
+<h2>Turn on Sync</h2>
+<ol>
+  <li>Open <strong>Settings › Sync</strong> (Account menu › <strong>Sync</strong>, or search <em>Sync</em> in the command palette).</li>
+  <li>Switch on <strong>Sync with my devices</strong> on each computer.</li>
+  <li>The first time, Windows may ask whether NexTaskSpace can use <strong>private networks</strong>. Allow it, or the other computer can't find this one. Public networks are not needed. On Linux with a firewall, see <a href="#ports">Ports</a>.</li>
+</ol>
+
+<h2>Pair Two Computers</h2>
+<p>Pairing happens once per pair of devices.</p>
+<ol>
+  <li>On the first computer, choose <strong>+ Add a device</strong>. It shows an 8-digit code.</li>
+  <li>On the second computer, choose <strong>Join a device</strong>, pick the first computer from <em>Found on this network</em> and type the code.</li>
+  <li>Choose what happens to the second computer's data:
+    <ul>
+      <li><strong>Merge both</strong> keeps everything from both computers. A task key that both computers used, such as <code>WEB-52</code>, gets the next free number on one of them.</li>
+      <li><strong>Use the other computer's data</strong> backs this computer up first (a <em>Before restore</em> backup in <a href="../advanced/backup-restore.html">Backup and data</a>), then replaces its data with the other computer's.</li>
+    </ul>
+  </li>
+  <li>Choose <strong>Join</strong>. Both computers then show each other under <strong>Devices</strong>.</li>
+</ol>
+
+<div class="shot-row">
+<figure class="shot">
+  <a href="../assets/images/screens/sync-add.png"><img src="../assets/images/screens/sync-add.png" alt="Add a device dialog showing an 8-digit code and a countdown" width="1280" height="800" loading="lazy"></a>
+  <figcaption>Add a device: the code works once, for five minutes.</figcaption>
+</figure>
+<figure class="shot">
+  <a href="../assets/images/screens/sync-join.png"><img src="../assets/images/screens/sync-join.png" alt="Join a device dialog with the nearby computers, the code and the Merge or Replace choice" width="1280" height="800" loading="lazy"></a>
+  <figcaption>Join a device: pick the computer, type the code, choose Merge or Replace.</figcaption>
+</figure>
+</div>
+
+<p>A code works <strong>once</strong> and for <strong>five minutes</strong>. A wrong code uses it up: show a new one and try again.</p>
+
+<h2>When Devices Sync</h2>
+<ul>
+  <li>Paired devices on the same network sync a few seconds after a change, and at least once a minute while both are on.</li>
+  <li><strong>Sync now</strong> syncs straight away with every paired device on this network.</li>
+  <li>A device that is away (a laptop on the road) catches up the next time both are on the same network. You can keep working on both in the meantime.</li>
+  <li>With three devices, changes pass through any of them: A to B, then B to C.</li>
+  <li>While Sync is on, the foot of the sidebar shows how it's going: <em>Synced 2m ago</em>, <em>Syncing…</em>, or a warning such as <em>Can't reach OFFICE-PC</em>. With several devices it counts who is here (<em>Synced 2m ago · 1 of 3 here</em>); hover it for a line per device. A device that is simply away (off, asleep, elsewhere) never turns it orange: only one that failed when tried, or whose clock is off. Click it to open Settings › Sync.</li>
+  <li><strong>Last sync</strong> lists what came in (tasks, notes, epics, releases and projects), each a link that opens it.</li>
+</ul>
+
+<h2>What Syncs</h2>
+<div class="table-wrap" tabindex="0"><table>
+  <thead><tr><th>Syncs</th><th>Stays on each device</th></tr></thead>
+  <tbody><tr><td>Projects, tasks, comments, labels, epics, releases, board columns, Today's plan, History, desktop notes, and attachment files</td><td>Settings (theme, limits, shortcuts, profile), backups and the backup folder, agent activity</td></tr></tbody>
+</table></div>
+
+<h2>When Both Computers Changed the Same Task</h2>
+<ul>
+  <li><strong>Different fields are merged.</strong> If you change a task's title on one computer and its priority on the other, both changes stay.</li>
+  <li><strong>For the same field, the later edit wins, and the other is kept.</strong> <strong>Last sync</strong> lists the task under <em>Changed on both devices</em>. In the task's History, the edit that wasn't kept is marked <em>Not kept</em>, and <strong>Use this version</strong> brings it back on every device.</li>
+  <li><strong>Keep clocks right.</strong> "Later" goes by each computer's clock. If two clocks are more than a minute apart, the device row says so; turn on automatic time on both.</li>
+  <li><strong>Clashing names are settled the same way on every device.</strong> Two new projects with the same key become, for example, <code>WEB</code> and <code>WEB2</code>. Two new tasks with the same number: one gets the next free number. Two labels with the same name: one becomes <em>name 2</em>. <strong>Last sync</strong> lists each change like this.</li>
+  <li>Deleting a task on one computer deletes it on the others, as it does on one computer.</li>
+</ul>
+
+<h2>Rename a Device</h2>
+<ul>
+  <li><strong>This computer:</strong> in <strong>Settings › Sync › This computer</strong>, choose the pencil next to its name. Other devices show the new name after their next sync. <strong>Use the system name</strong> goes back to the computer's own name.</li>
+  <li><strong>A paired device:</strong> open its <strong>⋯</strong> menu › <strong>Rename…</strong>. The name is shown on this computer only, with the device's own name beside it in brackets.</li>
+</ul>
+
+<h2>Remove a Device</h2>
+<p>Open the device's <strong>⋯</strong> menu › <strong>Remove…</strong>. The two computers stop syncing; nothing is deleted on either one. To sync again, pair them with a new code.</p>
+
+<h2>Security</h2>
+<ul>
+  <li><strong>Pairing:</strong> the 8-digit code is used once to agree a secret key (SPAKE2). The code itself never crosses the network, and a wrong guess ends the attempt.</li>
+  <li><strong>Every sync</strong> is encrypted and checked with that pair's key (Noise protocol, ChaCha20-Poly1305). A device that was not paired cannot read or send changes.</li>
+  <li><strong>Private networks only:</strong> Sync answers only private, link-local and loopback addresses. Devices find each other with mDNS (<code>_nextaskspace._tcp</code>) on the local network.</li>
+  <li><strong>Turning Sync off</strong> closes the listener and stops discovery straight away.</li>
+</ul>
+
+<h2>Troubleshooting</h2>
+<div class="table-wrap" tabindex="0"><table>
+  <thead><tr><th>Problem</th><th>What to do</th></tr></thead>
+  <tbody>
+    <tr><td>The other computer is not in <em>Found on this network</em></td><td>Check both are on the same network with Sync on, and that Windows allowed NexTaskSpace on <strong>private networks</strong> (Windows Security › Firewall › Allow an app). Guest Wi-Fi networks often keep devices apart.</td></tr>
+    <tr><td>It shows <em>Not adding a device</em></td><td>Choose <strong>+ Add a device</strong> on that computer first.</td></tr>
+    <tr><td>The code did not match</td><td>Show a new code on the other computer and type it again. Each code works once.</td></tr>
+    <tr><td>A device stays <em>Not on this network</em></td><td>Open NexTaskSpace on it with Sync on. Sync runs only while the app runs (in the window or the tray). The device row says why it can't be reached: no answer usually means a firewall; a refused connection means the app or Sync is off there.</td></tr>
+    <tr><td>Both are on, but they never find each other</td><td>Some networks (office, mesh Wi-Fi, VPNs) block device discovery. On one computer, open <strong>Settings › Sync › This computer</strong>, choose <strong>Fixed</strong> port and note the address shown (for example <code>192.168.1.20:23645</code>). On the other, use <strong>Join a device › Not listed? Connect by address</strong>, or <strong>Set address</strong> on an already paired device. Allow that port in the firewall.</td></tr>
+    <tr><td>Still stuck</td><td><strong>Copy diagnostics</strong> under This computer copies a short report (addresses, port, what each device can see, recent problems). It has no codes, keys or task data.</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Ports</h2>
+<ul>
+  <li><strong>Any free port</strong> (the default): the system picks a port no other program is using, each time Sync starts.</li>
+  <li><strong>Fixed</strong>: needed only to connect by address. It must be from 1024 to 32767: lower ports belong to the system, and higher ones are handed out by Windows and Linux for other connections (Windows also reserves blocks of them for Hyper-V and WSL). Ports common programs use, such as Remote Desktop (3389), mDNS (5353), databases and development servers, are refused. <code>23645</code> is suggested.</li>
+  <li>A port another program already holds is never taken: Sync tests it first and says which port to change.</li>
+  <li>Addresses of virtual adapters (WSL, Hyper-V, Docker, VirtualBox) are not shown, since other devices can't reach them.</li>
+  <li>On Fedora with the firewall on, allow the port: <code>sudo firewall-cmd --permanent --add-port=23645/tcp --add-service=mdns</code>, then <code>sudo firewall-cmd --reload</code>.</li>
+</ul>
+
+<p>Sync keeps a log of every change so devices can catch up. Once a day, entries older than 30 days that a later change replaced are removed; the data itself is untouched.</p>
+
+<p>Windows and Linux computers sync with each other the same way. Sync is built so other platforms (macOS, Android) can join later.</p>
+      </article>
+      <nav class="pager" aria-label="Page navigation">
+        <a class="pager-link prev" href="../advanced/data-management.html">
+                <span class="pager-dir">← Previous</span>
+                <span class="pager-title">Export and import</span>
+              </a>
+        <a class="pager-link next" href="../user-guide/settings.html">
+                <span class="pager-dir">Next →</span>
+                <span class="pager-title">Settings overview</span>
+              </a>
+      </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list" id="toc-list"></ul>
+      <div class="toc-more"><a href="https://github.com/smnexstudio/NexTaskSpace/issues/new">Report a problem with this page</a></div>
+    </aside>
+  </div>
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="https://smnexstudio.github.io/index.html"><img src="../assets/images/smnexstudio.svg" alt="" width="28" height="28"><span>SM NexStudio</span></a>
+        <p>Small, open-source apps that keep your data on your own device.</p>
+      </div>
+      <div class="foot-col">
+        <h2>Apps</h2>
+        <a href="https://smnexstudio.github.io/panelglass.html">Panelglass</a>
+        <a href="https://smnexstudio.github.io/memora.html">Memora</a>
+        <a href="https://smnexstudio.github.io/nextaskspace.html">NexTaskSpace</a>
+      </div>
+      <div class="foot-col">
+        <h2>Docs &amp; privacy</h2>
+        <a href="../index.html">NexTaskSpace docs</a>
+        <a href="https://smnexstudio.github.io/panelglass-privacy-policy.html">Panelglass policy</a>
+        <a href="https://smnexstudio.github.io/memora-privacy-policy.html">Memora policy</a>
+      </div>
+      <div class="foot-col">
+        <h2>Contact</h2>
+        <a href="https://github.com/smnexstudio/Panelglass/issues">Panelglass issues</a>
+        <a href="https://github.com/smnexstudio/Memora/issues">Memora issues</a>
+        <a href="https://github.com/smnexstudio/NexTaskSpace/issues">NexTaskSpace issues</a>
+      </div>
+    </div>
+    <div class="foot-base"><span>&copy; 2026 SM NexStudio</span><span>For Android, Windows and Linux. No cookies on this site.</span></div>
+  </footer>
+
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-label="Search documentation" data-open="false">
+    <div class="search-panel">
+      <div class="search-input-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="search-input" class="search-input" type="search" placeholder="Search pages, CLI commands, settings, FAQ…" autocomplete="off">
+        <kbd>Esc</kbd>
+      </div>
+      <div id="search-results" class="search-results" role="listbox"></div>
+    </div>
+  </div>
+
+  <script src="../assets/js/search-index.js"></script>
+  <script src="../assets/js/docs.js"></script>
+</body>
+</html>

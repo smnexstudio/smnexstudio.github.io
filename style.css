@@ -5,7 +5,7 @@
   --surface: #FFFFFF;
   --ink: #15171C;
   --ink-2: #4B515D;
-  --ink-3: #6B7280;
+  --ink-3: #5F6673;
   --line: #E3E6EB;
   --brand: #D85A30;
   --brand-text: #B5461F; /* brand orange darkened to 5:1 for text on the page background */
@@ -237,7 +237,7 @@ p { margin: 0; }
 
 /* Band */
 .band { padding-block: clamp(24px, 5vw, 56px) clamp(48px, 8vw, 96px); }
-.band__in { background: var(--brand); color: var(--on-dark); border-radius: var(--r-xl); padding: clamp(28px, 6vw, 72px); display: grid; gap: 16px; justify-items: start; }
+.band__in { background: var(--brand-text); color: var(--on-dark); border-radius: var(--r-xl); padding: clamp(28px, 6vw, 72px); display: grid; gap: 16px; justify-items: start; }
 .band h2 { font-size: var(--t-h2); max-width: 18ch; }
 .band p { max-width: 38em; font-size: var(--t-lede); opacity: .92; }
 .band__cta { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px; }
@@ -259,6 +259,7 @@ p { margin: 0; }
 .phero { background: var(--accent-tint); padding-block: clamp(28px, 5vw, 64px) clamp(28px, 5vw, 56px); }
 .is-pg .phero { background: var(--pg-tint); }
 .is-mem .phero { background: var(--mem-tint); }
+.is-nts .phero { background: var(--nts-tint); }
 .phero__in { display: grid; gap: 20px; }
 .crumbs { display: flex; flex-wrap: wrap; gap: 8px; font-size: .875rem; color: var(--ink-3); }
 .crumbs a { color: var(--ink-2); }
@@ -415,3 +416,49 @@ code { font: 500 .85em/1 var(--f-mono); background: var(--surface); border: 1px 
 .more strong { display: block; font: 700 1.2rem/1.2 var(--f-display); }
 .more span { color: var(--ink-2); font-size: .9375rem; }
 @media (max-width: 700px) { .more { grid-template-columns: 1fr; } }
+
+/* ---------- NexTaskSpace: indigo, as Panelglass is yellow and Memora red ---------- */
+:root { --nts: #5B5FD6; --nts-tint: #E8E9FB; --nts-deep: #2E3192; --nts-ink: #2F3350; }
+.is-nts { --app: var(--nts); --app-tint: var(--nts-tint); --app-deep: var(--nts-deep); --app-on: var(--on-dark); }
+.btn--nts { background: var(--nts); color: var(--on-dark); }
+.btn--nts:hover { box-shadow: 0 8px 20px -8px rgb(46 49 146 / .6); }
+.product--nts { background: var(--nts-tint); }
+.product--nts .stats dd { color: var(--nts-deep); }
+.product--nts .product__copy { order: 2; }
+.product--nts .product__art { order: 1; }
+
+/* A desktop window, where the Android apps get a phone */
+.window { margin: 0; background: var(--surface); border-radius: 14px; padding: 22px 6px 6px; box-shadow: var(--shadow); position: relative; }
+.window::before { content: ""; position: absolute; left: 12px; top: 8px; width: 34px; height: 7px;
+  background: radial-gradient(circle, #D5D9E0 3.5px, transparent 4px) 0 0 / 12px 7px repeat-x; }
+.window img { border-radius: 8px; width: 100%; height: auto; }
+
+.hero__art--desk .window { position: absolute; left: 0; top: 18%; width: 80%; transform: rotate(-2deg); z-index: 1; }
+.hero__art--desk .phone { width: clamp(120px, 13vw, 190px); }
+.hero__art--desk .phone--front { left: auto; right: 16%; top: 40%; transform: rotate(-5deg); z-index: 3; }
+.hero__art--desk .phone--back { right: 0; top: 2%; transform: rotate(6deg); z-index: 2; }
+.hero__art--desk .hero__chip--a { left: 2%; bottom: 6%; }
+.hero__art--desk .hero__chip--b { right: auto; left: 4%; top: 6%; }
+
+.product__art--nts { position: relative; display: flex; align-items: center; min-height: clamp(320px, 36vw, 480px); padding-bottom: 40px; }
+.product__art--nts .window { width: 100%; transform: rotate(-1.5deg); }
+.cli-card { position: absolute; right: clamp(0px, 2vw, 24px); bottom: 0; z-index: 2; display: grid; gap: 4px; padding: 16px 18px; border-radius: var(--r-md);
+  background: var(--ink); color: #C9CCD6; font: 500 .8125rem/1.5 var(--f-mono); box-shadow: var(--shadow); transform: rotate(2deg); max-width: 92%; }
+.cli-card__prompt { color: #fff; }
+.cli-card__prompt::before { content: "$ "; color: var(--nts-tint); opacity: .6; }
+
+.ahero .window { width: 100%; transform: rotate(-1.5deg); }
+.shotgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
+.shotgrid figure { margin: 0; display: grid; gap: 12px; }
+.shotgrid figcaption { color: var(--ink-2); font-size: .9375rem; }
+.code { margin: 8px 0 0; padding: 14px 16px; border-radius: var(--r-md); background: var(--ink); color: #E8E9FB; font: 500 .8125rem/1.65 var(--f-mono); overflow-x: auto; white-space: pre-wrap; }
+
+@media (max-width: 920px) {
+  .product--nts .product__copy, .product--nts .product__art { order: 0; }
+  .product__art--nts { min-height: 0; }
+}
+@media (max-width: 860px) {
+  .hero__art--desk .window { width: 86%; top: 22%; }
+  .hero__art--desk .phone { width: clamp(100px, 26vw, 160px); }
+}
+@media (max-width: 640px) { .shotgrid { grid-template-columns: 1fr; } }

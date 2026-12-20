@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="docs-root" content="..">
+  <meta name="description" content="Fix ntscli-task problems: command not found, exit code 2 from the WIP limit or read-only mode, unknown statuses, and labels that don't exist.">
+  <!-- seo -->
+  <link rel="canonical" href="https://smnexstudio.github.io/nextaskspace/docs/troubleshooting/cli-issues.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#F5F6F8">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SM NexStudio">
+  <meta property="og:title" content="Command-line problems — NexTaskSpace Documentation">
+  <meta property="og:description" content="Fix ntscli-task problems: command not found, exit code 2 from the WIP limit or read-only mode, unknown statuses, and labels that don't exist.">
+  <meta property="og:url" content="https://smnexstudio.github.io/nextaskspace/docs/troubleshooting/cli-issues.html">
+  <meta property="og:image" content="https://smnexstudio.github.io/nextaskspace/docs/assets/images/screens/today.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="The NexTaskSpace Today screen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Command-line problems — NexTaskSpace Documentation">
+  <meta name="twitter:description" content="Fix ntscli-task problems: command not found, exit code 2 from the WIP limit or read-only mode, unknown statuses, and labels that don't exist.">
+  <meta name="twitter:image" content="https://smnexstudio.github.io/nextaskspace/docs/assets/images/screens/today.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Command-line problems","description":"Fix ntscli-task problems: command not found, exit code 2 from the WIP limit or read-only mode, unknown statuses, and labels that don't exist.","url":"https://smnexstudio.github.io/nextaskspace/docs/troubleshooting/cli-issues.html","inLanguage":"en","image":"https://smnexstudio.github.io/nextaskspace/docs/assets/images/screens/today.png","isPartOf":{"@id":"https://smnexstudio.github.io/nextaskspace/docs/#website"},"about":{"@type":"SoftwareApplication","name":"NexTaskSpace"},"publisher":{"@type":"Organization","name":"SM NexStudio","url":"https://smnexstudio.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NexTaskSpace","item":"https://smnexstudio.github.io/nextaskspace/docs/"},{"@type":"ListItem","position":2,"name":"Troubleshooting"},{"@type":"ListItem","position":3,"name":"Command line","item":"https://smnexstudio.github.io/nextaskspace/docs/troubleshooting/cli-issues.html"}]}]}</script>
+  <!-- /seo -->
+  <title>Command-line problems — NexTaskSpace Documentation</title>
+  <link rel="icon" type="image/png" href="../assets/images/favicon-32.png">
+  <link rel="stylesheet" href="../assets/css/docs.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-bar">
+    <div class="bar-in">
+      <button type="button" id="menu-toggle" class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <a class="brand" href="https://smnexstudio.github.io/index.html" aria-label="SM NexStudio home"><img src="../assets/images/smnexstudio.svg" alt="" width="32" height="32"><span>SM NexStudio</span></a>
+      <span class="bar-slash" aria-hidden="true">/</span>
+      <a class="bar-docs" href="../index.html">Docs</a>
+      <button type="button" id="search-trigger" class="search-trigger" aria-label="Search NexTaskSpace docs">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span>Search NexTaskSpace docs</span>
+      </button>
+      <nav class="bar-links" aria-label="Site">
+        <a href="https://smnexstudio.github.io/index.html#apps">Apps</a>
+        <a href="https://smnexstudio.github.io/index.html#privacy">Privacy</a>
+        <a class="gh-btn" href="https://github.com/smnexstudio" aria-label="SM NexStudio on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg><span>GitHub</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-band" aria-labelledby="page-title">
+    <div class="band-in">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a class="crumb-app" href="../index.html"><img src="../assets/images/app-icon.png" alt="" width="22" height="22">NexTaskSpace</a>
+        <span>›</span>
+        <span>Troubleshooting</span>
+        <span>›</span>
+        <span aria-current="page">Command line</span>
+      </nav>
+      <h1 id="page-title">Command-line problems</h1>
+      <p class="page-lead">Problems running <code>ntscli-task</code>. The message it prints on the terminal usually says what to do.</p>
+    </div>
+  </section>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Documentation navigation">
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Introduction</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../index.html">Documentation home</a></li>
+        <li><a class="nav-link" href="../getting-started/index.html">What is NexTaskSpace?</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Getting Started</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../getting-started/installation.html">Installation</a></li>
+        <li><a class="nav-link" href="../getting-started/first-launch.html">First launch</a></li>
+        <li><a class="nav-link" href="../getting-started/initial-setup.html">Recommended setup</a></li>
+        <li><a class="nav-link" href="../getting-started/quick-start.html">Quick start</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Core Concepts</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../user-guide/index.html">Tour of the window</a></li>
+        <li><a class="nav-link" href="../user-guide/task-lifecycle.html">Statuses</a></li>
+        <li><a class="nav-link" href="../user-guide/labels-priorities.html">Labels, priorities and types</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Projects and Tasks</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../user-guide/projects.html">Projects</a></li>
+        <li><a class="nav-link" href="../user-guide/tasks.html">Tasks</a></li>
+        <li><a class="nav-link" href="../user-guide/epics-releases.html">Epics and releases</a></li>
+        <li><a class="nav-link" href="../user-guide/backlog.html">Backlog and lists</a></li>
+        <li><a class="nav-link" href="../user-guide/search-filters.html">Search and filters</a></li>
+        <li><a class="nav-link" href="../user-guide/history.html">History</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Daily Work</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../user-guide/today.html">Today</a></li>
+        <li><a class="nav-link" href="../user-guide/boards.html">Boards</a></li>
+        <li><a class="nav-link" href="../user-guide/triage.html">Quick capture and Inbox</a></li>
+        <li><a class="nav-link" href="../user-guide/notes.html">Notes</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Data, Backups and Sync</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../advanced/index.html">Your data</a></li>
+        <li><a class="nav-link" href="../advanced/backup-restore.html">Backups and restore</a></li>
+        <li><a class="nav-link" href="../advanced/data-management.html">Export and import</a></li>
+        <li><a class="nav-link" href="../user-guide/sync.html">Sync</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Settings</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../user-guide/settings.html">Settings overview</a></li>
+        <li><a class="nav-link" href="../advanced/customization.html">Limits</a></li>
+        <li><a class="nav-link" href="../advanced/keyboard-shortcuts.html">Change shortcuts</a></li>
+        <li><a class="nav-link" href="../advanced/automation.html">Automation</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Command Line</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../cli/index.html">Overview</a></li>
+        <li><a class="nav-link" href="../cli/installation.html">Setup</a></li>
+        <li><a class="nav-link" href="../cli/task-management.html">Everyday examples</a></li>
+        <li><a class="nav-link" href="../cli/commands.html">Command reference</a></li>
+        <li><a class="nav-link" href="../cli/json-output.html">JSON output</a></li>
+        <li><a class="nav-link" href="../cli/scripting.html">Scripting</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>AI Agents</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../integrations/index.html">Overview</a></li>
+        <li><a class="nav-link" href="../integrations/ai-agents.html">How agents work</a></li>
+        <li><a class="nav-link" href="../integrations/claude-code.html">Claude Code</a></li>
+        <li><a class="nav-link" href="../integrations/openai-codex.html">Codex and AGENTS.md</a></li>
+        <li><a class="nav-link" href="../integrations/gemini-cli.html">Gemini CLI and Qwen Code</a></li>
+        <li><a class="nav-link" href="../integrations/cursor-and-editors.html">Cursor, Copilot and others</a></li>
+        <li><a class="nav-link" href="../integrations/agent-skills.html">The agent skill</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="true">
+      <button type="button" class="nav-group-btn" aria-expanded="true">
+        <span>Troubleshooting</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../troubleshooting/index.html">Overview</a></li>
+        <li><a class="nav-link" href="../troubleshooting/installation-issues.html">Install and startup</a></li>
+        <li><a class="nav-link" href="../troubleshooting/common-errors.html">Messages in the app</a></li>
+        <li><a class="nav-link" href="../troubleshooting/database-issues.html">Data and restore</a></li>
+        <li><a class="nav-link active" href="../troubleshooting/cli-issues.html">Command line</a></li>
+        <li><a class="nav-link" href="../troubleshooting/ai-agent-issues.html">AI agents</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>FAQ</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../faq/index.html">Frequently asked questions</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Reference</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../reference/index.html">Overview</a></li>
+        <li><a class="nav-link" href="../reference/configuration.html">Settings reference</a></li>
+        <li><a class="nav-link" href="../reference/keyboard-shortcuts.html">Keyboard shortcuts</a></li>
+        <li><a class="nav-link" href="../reference/terminology.html">Glossary</a></li>
+        <li><a class="nav-link" href="../reference/system-requirements.html">System requirements</a></li>
+      </ul>
+    </div>
+    </aside>
+
+    <main id="main-content" class="docs-main">
+      <article>
+<h2>"ntscli-task is not recognized" or "command not found"</h2>
+<p><strong>Problem:</strong> the terminal doesn't know the command.</p>
+<p><strong>Possible causes:</strong> the terminal was open before you installed NexTaskSpace; the PATH box wasn't ticked during the Windows install; or on Linux, you use the AppImage.</p>
+<p><strong>Solution:</strong></p>
+<ol>
+  <li>Open a <strong>new</strong> terminal window and try again.</li>
+  <li>On Windows, add <code>%LOCALAPPDATA%\NexTaskSpace\bin</code> to your PATH; see <a href="../cli/installation.html">Set up the command line</a>.</li>
+  <li>On Linux, install the <code>.deb</code> or <code>.rpm</code> package, which puts <code>ntscli-task</code> in <code>/usr/bin</code>.</li>
+</ol>
+<p><strong>Check:</strong> <code>ntscli-task --version</code> prints its version, such as <code>ntscli-task 1.0.0</code>.</p>
+
+<h2>A command fails with exit code 2</h2>
+<p><strong>Problem:</strong> a command stops and the exit code is <code>2</code>.</p>
+<p><strong>Cause:</strong> a rule said no. The message says which:</p>
+<ul>
+  <li><em>The WIP limit is … Finish or move one first.</em>: too many tasks are In progress.</li>
+  <li><em>… projects are active. Pause one first…</em>: the active project cap is reached.</li>
+  <li><em>NexTaskSpace is set to read only for agents.</em>: you used <code>--agent</code> (or <code>NTS_AGENT</code> is set) and agents are read only.</li>
+</ul>
+<p><strong>Solution:</strong> move a task out of In progress (<code>ntscli-task list --status in_progress</code> shows them), pause a project, or turn on <strong>Agents can change tasks</strong> in <strong>Settings › Agents</strong>. If you didn't mean to act as an agent, check that <code>NTS_AGENT</code> isn't set.</p>
+<p><strong>Check:</strong> the command succeeds, with exit code <code>0</code>.</p>
+
+<h2>A command fails with exit code 1</h2>
+<p><strong>Problem:</strong> a command stops with a message and exit code <code>1</code>.</p>
+<p><strong>Cause:</strong> something in the command is wrong: a task key or project that doesn't exist, a mistyped option, or a value it doesn't accept, such as <em>Unknown status</em>.</p>
+<p><strong>Solution:</strong> read the message; it names the problem and the values it accepts. Check the syntax with <code>ntscli-task --help</code> or the <a href="../cli/commands.html">Command reference</a>. There is no <code>delete</code> command; use <code>cancel</code> or <code>archive</code>.</p>
+<p><strong>Check:</strong> the corrected command succeeds.</p>
+
+<h2>Adding a label fails because it doesn't exist</h2>
+<p><strong>Problem:</strong> <code>ntscli-task label WEB-12 add hotfix</code>, or <code>add ... --label hotfix</code>, fails.</p>
+<p><strong>Cause:</strong> labels belong to a project and must exist before you use them.</p>
+<p><strong>Solution:</strong> add <code>--create</code> to <code>label ... add</code>, create the label first with <code>ntscli-task label create WEB hotfix</code>, or create it in the app (<kbd>Shift+L</kbd> on a project page).</p>
+<p><strong>Check:</strong> <code>ntscli-task show WEB-12</code> lists the label.</p>
+      </article>
+      <nav class="pager" aria-label="Page navigation">
+        <a class="pager-link prev" href="../troubleshooting/database-issues.html">
+                <span class="pager-dir">← Previous</span>
+                <span class="pager-title">Data and restore</span>
+              </a>
+        <a class="pager-link next" href="../troubleshooting/ai-agent-issues.html">
+                <span class="pager-dir">Next →</span>
+                <span class="pager-title">AI agents</span>
+              </a>
+      </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list" id="toc-list"></ul>
+      <div class="toc-more"><a href="https://github.com/smnexstudio/NexTaskSpace/issues/new">Report a problem with this page</a></div>
+    </aside>
+  </div>
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="https://smnexstudio.github.io/index.html"><img src="../assets/images/smnexstudio.svg" alt="" width="28" height="28"><span>SM NexStudio</span></a>
+        <p>Small, open-source apps that keep your data on your own device.</p>
+      </div>
+      <div class="foot-col">
+        <h2>Apps</h2>
+        <a href="https://smnexstudio.github.io/panelglass.html">Panelglass</a>
+        <a href="https://smnexstudio.github.io/memora.html">Memora</a>
+        <a href="https://smnexstudio.github.io/nextaskspace.html">NexTaskSpace</a>
+      </div>
+      <div class="foot-col">
+        <h2>Docs &amp; privacy</h2>
+        <a href="../index.html">NexTaskSpace docs</a>
+        <a href="https://smnexstudio.github.io/panelglass-privacy-policy.html">Panelglass policy</a>
+        <a href="https://smnexstudio.github.io/memora-privacy-policy.html">Memora policy</a>
+      </div>
+      <div class="foot-col">
+        <h2>Contact</h2>
+        <a href="https://github.com/smnexstudio/Panelglass/issues">Panelglass issues</a>
+        <a href="https://github.com/smnexstudio/Memora/issues">Memora issues</a>
+        <a href="https://github.com/smnexstudio/NexTaskSpace/issues">NexTaskSpace issues</a>
+      </div>
+    </div>
+    <div class="foot-base"><span>&copy; 2026 SM NexStudio</span><span>For Android, Windows and Linux. No cookies on this site.</span></div>
+  </footer>
+
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-label="Search documentation" data-open="false">
+    <div class="search-panel">
+      <div class="search-input-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="search-input" class="search-input" type="search" placeholder="Search pages, CLI commands, settings, FAQ…" autocomplete="off">
+        <kbd>Esc</kbd>
+      </div>
+      <div id="search-results" class="search-results" role="listbox"></div>
+    </div>
+  </div>
+
+  <script src="../assets/js/search-index.js"></script>
+  <script src="../assets/js/docs.js"></script>
+</body>
+</html>

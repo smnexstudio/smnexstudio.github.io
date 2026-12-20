@@ -3,23 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SM NexStudio | Privacy-First, Open-Source Android Apps</title>
-<meta name="description" content="SM NexStudio builds Panelglass and Memora: open-source Android apps that keep your data on your device. On-device manga translation and birthday reminders with zero tracking.">
+<title>SM NexStudio | Privacy-First, Open-Source Apps</title>
+<meta name="description" content="SM NexStudio builds Panelglass, Memora and NexTaskSpace: open-source apps that keep your data on your device. On-device manga translation, birthday reminders and an offline task tracker, with zero tracking.">
 <meta name="author" content="SM NexStudio">
 <meta name="robots" content="index, follow">
+<link rel="canonical" href="https://smnexstudio.github.io/">
 
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SM NexStudio">
-<meta property="og:title" content="SM NexStudio | Privacy-First, Open-Source Android Apps">
-<meta property="og:description" content="Open-source Android apps built to stay out of your business. Panelglass on-device manga translator and Memora birthday reminders. Zero ads, zero tracking.">
-<meta property="og:image" content="/assets/panelglass-reader-en.webp">
+<meta property="og:url" content="https://smnexstudio.github.io/">
+<meta property="og:title" content="SM NexStudio | Privacy-First, Open-Source Apps">
+<meta property="og:description" content="Open-source apps built to stay out of your business: Panelglass, Memora and NexTaskSpace. Zero ads, zero tracking.">
+<meta property="og:image" content="https://smnexstudio.github.io/assets/panelglass-reader-en.webp">
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SM NexStudio | Privacy-First, Open-Source Android Apps">
-<meta name="twitter:description" content="Open-source Android apps built to stay out of your business. Panelglass on-device manga translator and Memora birthday reminders. Zero ads, zero tracking.">
-<meta name="twitter:image" content="/assets/panelglass-reader-en.webp">
+<meta name="twitter:title" content="SM NexStudio | Privacy-First, Open-Source Apps">
+<meta name="twitter:description" content="Open-source apps built to stay out of your business: Panelglass, Memora and NexTaskSpace. Zero ads, zero tracking.">
+<meta name="twitter:image" content="https://smnexstudio.github.io/assets/panelglass-reader-en.webp">
 
 <meta name="theme-color" content="#F5F6F8">
 <link rel="icon" href="assets/smnexstudio-favicon.svg" type="image/svg+xml">
@@ -35,21 +37,21 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "/#organization",
+      "@id": "https://smnexstudio.github.io/#organization",
       "name": "SM NexStudio",
-      "url": "/",
-      "logo": "/assets/smnexstudio.svg",
+      "url": "https://smnexstudio.github.io/",
+      "logo": "https://smnexstudio.github.io/assets/smnexstudio.svg",
       "sameAs": [
         "https://github.com/smnexstudio"
       ]
     },
     {
       "@type": "WebSite",
-      "@id": "/#website",
-      "url": "/",
+      "@id": "https://smnexstudio.github.io/#website",
+      "url": "https://smnexstudio.github.io/",
       "name": "SM NexStudio",
       "publisher": {
-        "@id": "/#organization"
+        "@id": "https://smnexstudio.github.io/#organization"
       }
     },
     {
@@ -63,7 +65,7 @@
         "priceCurrency": "USD"
       },
       "description": "On-device manga, manhwa, and manhua speech balloon translator powered by local AI and ML Kit.",
-      "url": "/panelglass.html",
+      "url": "https://smnexstudio.github.io/panelglass.html",
       "downloadUrl": "https://github.com/smnexstudio/Panelglass/releases/latest"
     },
     {
@@ -77,8 +79,22 @@
         "priceCurrency": "USD"
       },
       "description": "Birthday, anniversary and festival reminders with ready-made wishes and postcards for WhatsApp, SMS or email. Works offline and keeps your data on your phone.",
-      "url": "/memora.html",
+      "url": "https://smnexstudio.github.io/memora.html",
       "downloadUrl": "https://github.com/smnexstudio/Memora/releases/latest"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "NexTaskSpace",
+      "operatingSystem": "Windows 10, Windows 11, Linux",
+      "applicationCategory": "BusinessApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Personal, offline-first task tracker with Today's focus, Kanban boards, sync between your own computers and a command line for coding agents.",
+      "url": "https://smnexstudio.github.io/nextaskspace.html",
+      "downloadUrl": "https://github.com/smnexstudio/NexTaskSpace/releases/latest"
     }
   ]
 }
@@ -91,8 +107,8 @@
     <a class="brand" href="index.html"><img src="assets/smnexstudio.svg" alt="" width="32" height="32"><span>SM NexStudio</span></a>
     <button class="nav__toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu" data-nav-toggle><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="nav__menu" id="menu" data-nav-menu aria-label="Main">
-      <a href="panelglass.html">Panelglass</a>
-      <a href="memora.html">Memora</a>
+      <a href="index.html#apps">Apps</a>
+      <a href="nextaskspace/docs/index.html">Docs</a>
       <a href="index.html#privacy">Privacy</a>
       <a class="btn btn--sm btn--ink" href="https://github.com/smnexstudio" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg><span>GitHub</span></a>
     </nav>
@@ -103,14 +119,15 @@
   <section class="hero wrap">
     <div class="hero__copy">
       <p class="eyebrow">Free and open source</p>
-      <h1><span>Built for Android.</span> <span>Built to stay out of your&nbsp;business.</span></h1>
-      <p class="lede">Panelglass translates manga right inside the speech balloons, on your phone. Memora remembers every birthday and has the wish ready to send. Both are free and open source, with no ads, no accounts and no tracking.</p>
+      <h1><span>Built for your phone and desk.</span> <span>Built to stay out of your&nbsp;business.</span></h1>
+      <p class="lede">Panelglass translates manga right inside the speech balloons, on your phone. Memora remembers every birthday and has the wish ready to send. NexTaskSpace keeps your projects and today&rsquo;s focus on your own computer. All three are free and open source, with no ads, no accounts and no tracking.</p>
       <div class="hero__cta">
         <a class="btn btn--ink" href="#apps">See the apps <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
         <a class="btn btn--ghost" href="https://github.com/smnexstudio" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg> Source on GitHub</a>
       </div>
     </div>
-    <div class="hero__art" aria-hidden="true">
+    <div class="hero__art hero__art--desk" aria-hidden="true">
+      <figure class="window"><img src="assets/nextaskspace-today.png" alt="NexTaskSpace Today screen on Windows" width="1280" height="800"></figure>
       <figure class="phone phone--back"><img src="assets/memora-home.webp" alt="Memora birthday reminder home screen on Android" width="560" height="1245"></figure>
       <figure class="phone phone--front"><img src="assets/panelglass-reader-en.webp" alt="A comic page translated into English inside its speech balloons by Panelglass" width="560" height="1245"></figure>
       <div class="hero__chip hero__chip--a"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg> 0 trackers</div>
@@ -120,8 +137,8 @@
 
   <section class="apps wrap" id="apps" aria-labelledby="apps-h">
     <div class="sec-head">
-      <h2 id="apps-h">Two apps, built the same way</h2>
-      <p>Each one does a single job well, runs on your phone first, and publishes every line of its source.</p>
+      <h2 id="apps-h">Three apps, built the same way</h2>
+      <p>Each one does a single job well, runs on your own device first, and publishes every line of its source.</p>
     </div>
 
     <article class="product product--pg" id="panelglass">
@@ -172,20 +189,42 @@
         </div>
       </div>
     </article>
+
+    <article class="product product--nts" id="nextaskspace">
+      <div class="product__copy">
+        <div class="product__id"><img src="assets/nextaskspace-icon.png" alt="NexTaskSpace app icon" width="64" height="64"><div><h3><a href="nextaskspace.html">NexTaskSpace</a></h3><p>Task tracker &middot; Windows and Linux</p></div></div>
+        <p class="product__lede">Plan today, run every project on a Kanban board, and keep tasks, notes and history on your own computer. Pair your own computers to keep them in step, and let coding agents such as Claude Code work through its command line.</p>
+        <dl class="stats">
+          <div><dt>Platforms</dt><dd>2</dd></div>
+          <div><dt>Accounts needed</dt><dd>0</dd></div>
+          <div><dt>Servers of our own</dt><dd>0</dd></div>
+        </dl>
+        <div class="product__cta">
+          <a class="btn btn--nts" href="https://github.com/smnexstudio/NexTaskSpace/releases/latest" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg> Download</a>
+          <a class="btn btn--ghost" href="nextaskspace/docs/index.html"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg> Read the docs</a>
+        </div>
+        <a class="product__more" href="nextaskspace.html">More about NexTaskSpace <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="product__art product__art--nts">
+        <figure class="window"><img src="assets/nextaskspace-board-all.png" alt="NexTaskSpace board with tasks from every project in columns" width="1280" height="800" loading="lazy"></figure>
+        <div class="cli-card" aria-hidden="true"><span class="cli-card__prompt">ntscli-task today</span><span>Today&rsquo;s focus &middot; 3 of 5</span><span>WEB-41 &nbsp;Fix crash in the cart drawer</span></div>
+      </div>
+    </article>
   </section>
 
   <section class="compare wrap" id="privacy" aria-labelledby="privacy-h">
     <div class="sec-head">
       <h2 id="privacy-h">Privacy, side by side</h2>
-      <p>The short version of both policies. Panelglass is a browser, so it uses the network, and it tells you exactly when. Memora goes online only for festival dates and update checks.</p>
+      <p>The short version of each policy. Panelglass is a browser, so it uses the network, and it tells you exactly when. Memora goes online only for festival dates and update checks. NexTaskSpace stays off the network unless you turn on Sync.</p>
     </div>
     <div class="table-scroll" role="region" aria-label="Privacy comparison" tabindex="0">
       <table class="cmp">
         <thead><tr><th scope="col"><span class="sr">Question</span></th>
           <th scope="col"><span class="cmp__app"><img src="assets/panelglass-icon.webp" alt="" width="28" height="28">Panelglass</span></th>
-          <th scope="col"><span class="cmp__app"><img src="assets/memora-icon.webp" alt="" width="28" height="28">Memora</span></th></tr></thead>
-        <tbody><tr><th scope="row">Internet permission</th><td>Yes, it&rsquo;s a browser</td><td>Yes, for festival dates and updates</td></tr><tr><th scope="row">Data sent to SM NexStudio</th><td>Nothing</td><td>Nothing</td></tr><tr><th scope="row">Analytics or crash reports</th><td>None</td><td>None</td></tr><tr><th scope="row">Ads</th><td>None, and it blocks them on sites</td><td>None</td></tr><tr><th scope="row">Account or sign-in</th><td>None</td><td>None</td></tr><tr><th scope="row">What leaves your phone</th><td>Pages you open; model, language-pack and block-list downloads; a daily update check; and, if you pick it, crops of on-screen text sent to Gemini</td><td>Public festival dates, once you switch festivals on, and a weekly update check. Never your people, dates or notes</td></tr><tr><th scope="row">Licence</th><td>Apache-2.0</td><td>GPL-3.0</td></tr>
-          <tr class="cmp__links"><th scope="row">Full policy</th><td><a href="panelglass-privacy-policy.html">Read <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></td><td><a href="memora-privacy-policy.html">Read <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></td></tr>
+          <th scope="col"><span class="cmp__app"><img src="assets/memora-icon.webp" alt="" width="28" height="28">Memora</span></th>
+          <th scope="col"><span class="cmp__app"><img src="assets/nextaskspace-icon.png" alt="" width="28" height="28">NexTaskSpace</span></th></tr></thead>
+        <tbody><tr><th scope="row">Internet permission</th><td>Yes, it&rsquo;s a browser</td><td>Yes, for festival dates and updates</td><td>Only for Sync, which is off until you turn it on, and only on private networks</td></tr><tr><th scope="row">Data sent to SM NexStudio</th><td>Nothing</td><td>Nothing</td><td>Nothing</td></tr><tr><th scope="row">Analytics or crash reports</th><td>None</td><td>None</td><td>None</td></tr><tr><th scope="row">Ads</th><td>None, and it blocks them on sites</td><td>None</td><td>None</td></tr><tr><th scope="row">Account or sign-in</th><td>None</td><td>None</td><td>None</td></tr><tr><th scope="row">What leaves your device</th><td>Pages you open; model, language-pack and block-list downloads; a daily update check; and, if you pick it, crops of on-screen text sent to Gemini</td><td>Public festival dates, once you switch festivals on, and a weekly update check. Never your people, dates or notes</td><td>Nothing. With Sync on, your changes go only to the computers you paired, encrypted</td></tr><tr><th scope="row">Licence</th><td>Apache-2.0</td><td>GPL-3.0</td><td>Apache-2.0</td></tr>
+          <tr class="cmp__links"><th scope="row">Full policy</th><td><a href="panelglass-privacy-policy.html">Read <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></td><td><a href="memora-privacy-policy.html">Read <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></td><td><a href="nextaskspace-privacy-policy.html">Read <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></td></tr>
         </tbody>
       </table>
     </div>
@@ -194,10 +233,11 @@
   <section class="band wrap" aria-labelledby="band-h">
     <div class="band__in">
       <h2 id="band-h">Free, open source, and yours to check.</h2>
-      <p>Both apps are open source on GitHub: Panelglass under Apache-2.0, Memora under GPL-3.0. Every release ships a signed APK with a SHA-256 checksum next to it, and both apps check for updates and verify them before installing.</p>
+      <p>All three apps are open source on GitHub: Panelglass and NexTaskSpace under Apache-2.0, Memora under GPL-3.0. Every Android release ships a signed APK with a SHA-256 checksum next to it, and every NexTaskSpace release lists a SHA-256 checksum for each installer.</p>
       <div class="band__cta">
         <a class="btn btn--ink" href="https://github.com/smnexstudio/Panelglass/releases/latest" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg> Panelglass</a>
         <a class="btn btn--ink" href="https://github.com/smnexstudio/Memora/releases/latest" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg> Memora</a>
+        <a class="btn btn--ink" href="https://github.com/smnexstudio/NexTaskSpace/releases/latest" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg> NexTaskSpace</a>
       </div>
     </div>
   </section>
@@ -206,25 +246,29 @@
   <div class="wrap foot__in">
     <div class="foot__brand">
       <a class="brand" href="index.html"><img src="assets/smnexstudio.svg" alt="" width="32" height="32"><span>SM NexStudio</span></a>
-      <p>Small, open-source Android apps that keep your data on your phone.</p>
+      <p>Small, open-source apps that keep your data on your own device.</p>
     </div>
     <div class="foot__col">
       <h2>Apps</h2>
       <a href="panelglass.html">Panelglass</a>
       <a href="memora.html">Memora</a>
+      <a href="nextaskspace.html">NexTaskSpace</a>
     </div>
     <div class="foot__col">
-      <h2>Privacy</h2>
+      <h2>Docs &amp; privacy</h2>
+      <a href="nextaskspace/docs/index.html">NexTaskSpace docs</a>
       <a href="panelglass-privacy-policy.html">Panelglass policy</a>
       <a href="memora-privacy-policy.html">Memora policy</a>
+      <a href="nextaskspace-privacy-policy.html">NexTaskSpace policy</a>
     </div>
     <div class="foot__col">
       <h2>Contact</h2>
       <a href="https://github.com/smnexstudio/Panelglass/issues" target="_blank" rel="noopener noreferrer">Panelglass issues</a>
       <a href="https://github.com/smnexstudio/Memora/issues" target="_blank" rel="noopener noreferrer">Memora issues</a>
+      <a href="https://github.com/smnexstudio/NexTaskSpace/issues" target="_blank" rel="noopener noreferrer">NexTaskSpace issues</a>
     </div>
   </div>
-  <div class="wrap foot__base"><span>&copy; <span data-year>2026</span> SM NexStudio</span><span>Made for Android. No cookies on this site.</span></div>
+  <div class="wrap foot__base"><span>&copy; <span data-year>2026</span> SM NexStudio</span><span>For Android, Windows and Linux. No cookies on this site.</span></div>
 </footer>
 <script src="assets/main.js"></script>
 </body>

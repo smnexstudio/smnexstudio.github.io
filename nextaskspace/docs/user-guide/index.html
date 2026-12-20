@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="docs-root" content="..">
+  <meta name="description" content="The parts of the NexTaskSpace window: the sidebar, the top bar, the account menu and dialogs, and how the layout adapts to narrow windows.">
+  <!-- seo -->
+  <link rel="canonical" href="https://smnexstudio.github.io/nextaskspace/docs/user-guide/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#F5F6F8">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SM NexStudio">
+  <meta property="og:title" content="A tour of the window — NexTaskSpace Documentation">
+  <meta property="og:description" content="The parts of the NexTaskSpace window: the sidebar, the top bar, the account menu and dialogs, and how the layout adapts to narrow windows.">
+  <meta property="og:url" content="https://smnexstudio.github.io/nextaskspace/docs/user-guide/">
+  <meta property="og:image" content="https://smnexstudio.github.io/nextaskspace/docs/assets/images/screens/today.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="The NexTaskSpace Today screen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A tour of the window — NexTaskSpace Documentation">
+  <meta name="twitter:description" content="The parts of the NexTaskSpace window: the sidebar, the top bar, the account menu and dialogs, and how the layout adapts to narrow windows.">
+  <meta name="twitter:image" content="https://smnexstudio.github.io/nextaskspace/docs/assets/images/screens/today.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"A tour of the window","description":"The parts of the NexTaskSpace window: the sidebar, the top bar, the account menu and dialogs, and how the layout adapts to narrow windows.","url":"https://smnexstudio.github.io/nextaskspace/docs/user-guide/","inLanguage":"en","image":"https://smnexstudio.github.io/nextaskspace/docs/assets/images/screens/today.png","isPartOf":{"@id":"https://smnexstudio.github.io/nextaskspace/docs/#website"},"about":{"@type":"SoftwareApplication","name":"NexTaskSpace"},"publisher":{"@type":"Organization","name":"SM NexStudio","url":"https://smnexstudio.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NexTaskSpace","item":"https://smnexstudio.github.io/nextaskspace/docs/"},{"@type":"ListItem","position":2,"name":"Core Concepts"},{"@type":"ListItem","position":3,"name":"Tour of the window","item":"https://smnexstudio.github.io/nextaskspace/docs/user-guide/"}]}]}</script>
+  <!-- /seo -->
+  <title>A tour of the window — NexTaskSpace Documentation</title>
+  <link rel="icon" type="image/png" href="../assets/images/favicon-32.png">
+  <link rel="stylesheet" href="../assets/css/docs.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-bar">
+    <div class="bar-in">
+      <button type="button" id="menu-toggle" class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <a class="brand" href="https://smnexstudio.github.io/index.html" aria-label="SM NexStudio home"><img src="../assets/images/smnexstudio.svg" alt="" width="32" height="32"><span>SM NexStudio</span></a>
+      <span class="bar-slash" aria-hidden="true">/</span>
+      <a class="bar-docs" href="../index.html">Docs</a>
+      <button type="button" id="search-trigger" class="search-trigger" aria-label="Search NexTaskSpace docs">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span>Search NexTaskSpace docs</span>
+      </button>
+      <nav class="bar-links" aria-label="Site">
+        <a href="https://smnexstudio.github.io/index.html#apps">Apps</a>
+        <a href="https://smnexstudio.github.io/index.html#privacy">Privacy</a>
+        <a class="gh-btn" href="https://github.com/smnexstudio" aria-label="SM NexStudio on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg><span>GitHub</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-band" aria-labelledby="page-title">
+    <div class="band-in">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a class="crumb-app" href="../index.html"><img src="../assets/images/app-icon.png" alt="" width="22" height="22">NexTaskSpace</a>
+        <span>›</span>
+        <span>Core Concepts</span>
+        <span>›</span>
+        <span aria-current="page">Tour of the window</span>
+      </nav>
+      <h1 id="page-title">A tour of the window</h1>
+      <p class="page-lead">NexTaskSpace has one main window: a sidebar on the left, a top bar with search and <strong>New task</strong>, and the page you are working on. This page shows where everything is.</p>
+    </div>
+  </section>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Documentation navigation">
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Introduction</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../index.html">Documentation home</a></li>
+        <li><a class="nav-link" href="../getting-started/index.html">What is NexTaskSpace?</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Getting Started</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../getting-started/installation.html">Installation</a></li>
+        <li><a class="nav-link" href="../getting-started/first-launch.html">First launch</a></li>
+        <li><a class="nav-link" href="../getting-started/initial-setup.html">Recommended setup</a></li>
+        <li><a class="nav-link" href="../getting-started/quick-start.html">Quick start</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="true">
+      <button type="button" class="nav-group-btn" aria-expanded="true">
+        <span>Core Concepts</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link active" href="../user-guide/index.html">Tour of the window</a></li>
+        <li><a class="nav-link" href="../user-guide/task-lifecycle.html">Statuses</a></li>
+        <li><a class="nav-link" href="../user-guide/labels-priorities.html">Labels, priorities and types</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Projects and Tasks</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../user-guide/projects.html">Projects</a></li>
+        <li><a class="nav-link" href="../user-guide/tasks.html">Tasks</a></li>
+        <li><a class="nav-link" href="../user-guide/epics-releases.html">Epics and releases</a></li>
+        <li><a class="nav-link" href="../user-guide/backlog.html">Backlog and lists</a></li>
+        <li><a class="nav-link" href="../user-guide/search-filters.html">Search and filters</a></li>
+        <li><a class="nav-link" href="../user-guide/history.html">History</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Daily Work</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../user-guide/today.html">Today</a></li>
+        <li><a class="nav-link" href="../user-guide/boards.html">Boards</a></li>
+        <li><a class="nav-link" href="../user-guide/triage.html">Quick capture and Inbox</a></li>
+        <li><a class="nav-link" href="../user-guide/notes.html">Notes</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Data, Backups and Sync</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../advanced/index.html">Your data</a></li>
+        <li><a class="nav-link" href="../advanced/backup-restore.html">Backups and restore</a></li>
+        <li><a class="nav-link" href="../advanced/data-management.html">Export and import</a></li>
+        <li><a class="nav-link" href="../user-guide/sync.html">Sync</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Settings</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../user-guide/settings.html">Settings overview</a></li>
+        <li><a class="nav-link" href="../advanced/customization.html">Limits</a></li>
+        <li><a class="nav-link" href="../advanced/keyboard-shortcuts.html">Change shortcuts</a></li>
+        <li><a class="nav-link" href="../advanced/automation.html">Automation</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Command Line</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../cli/index.html">Overview</a></li>
+        <li><a class="nav-link" href="../cli/installation.html">Setup</a></li>
+        <li><a class="nav-link" href="../cli/task-management.html">Everyday examples</a></li>
+        <li><a class="nav-link" href="../cli/commands.html">Command reference</a></li>
+        <li><a class="nav-link" href="../cli/json-output.html">JSON output</a></li>
+        <li><a class="nav-link" href="../cli/scripting.html">Scripting</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>AI Agents</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../integrations/index.html">Overview</a></li>
+        <li><a class="nav-link" href="../integrations/ai-agents.html">How agents work</a></li>
+        <li><a class="nav-link" href="../integrations/claude-code.html">Claude Code</a></li>
+        <li><a class="nav-link" href="../integrations/openai-codex.html">Codex and AGENTS.md</a></li>
+        <li><a class="nav-link" href="../integrations/gemini-cli.html">Gemini CLI and Qwen Code</a></li>
+        <li><a class="nav-link" href="../integrations/cursor-and-editors.html">Cursor, Copilot and others</a></li>
+        <li><a class="nav-link" href="../integrations/agent-skills.html">The agent skill</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Troubleshooting</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../troubleshooting/index.html">Overview</a></li>
+        <li><a class="nav-link" href="../troubleshooting/installation-issues.html">Install and startup</a></li>
+        <li><a class="nav-link" href="../troubleshooting/common-errors.html">Messages in the app</a></li>
+        <li><a class="nav-link" href="../troubleshooting/database-issues.html">Data and restore</a></li>
+        <li><a class="nav-link" href="../troubleshooting/cli-issues.html">Command line</a></li>
+        <li><a class="nav-link" href="../troubleshooting/ai-agent-issues.html">AI agents</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>FAQ</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../faq/index.html">Frequently asked questions</a></li>
+      </ul>
+    </div>
+      <div class="nav-group" data-open="false">
+      <button type="button" class="nav-group-btn" aria-expanded="false">
+        <span>Reference</span>
+        <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l4 4-4 4"/></svg>
+      </button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../reference/index.html">Overview</a></li>
+        <li><a class="nav-link" href="../reference/configuration.html">Settings reference</a></li>
+        <li><a class="nav-link" href="../reference/keyboard-shortcuts.html">Keyboard shortcuts</a></li>
+        <li><a class="nav-link" href="../reference/terminology.html">Glossary</a></li>
+        <li><a class="nav-link" href="../reference/system-requirements.html">System requirements</a></li>
+      </ul>
+    </div>
+    </aside>
+
+    <main id="main-content" class="docs-main">
+      <article>
+<h2>The sidebar</h2>
+<p>The sidebar is how you move around. From top to bottom:</p>
+<ul>
+  <li><strong>Today</strong>: your focus list and what to work on next. See <a href="today.html">Today</a>.</li>
+  <li><strong>All projects</strong>: one board with the tasks of every active project. See <a href="boards.html">Boards</a>.</li>
+  <li><strong>Inbox</strong>: new captures waiting to be sorted. <strong>Parking lot</strong>: tasks you've set aside. See <a href="triage.html">Quick capture and Inbox</a>.</li>
+  <li><strong>Notes</strong>: short notes and checklists. See <a href="notes.html">Notes</a>.</li>
+  <li><strong>History</strong>: finished and cancelled tasks, week by week. See <a href="history.html">History</a>.</li>
+  <li><strong>Projects</strong>: your active projects. Open one to see its <strong>Overview</strong>, <strong>Board</strong>, <strong>Backlog</strong>, <strong>Epics</strong> and <strong>Releases</strong>. Paused projects are listed separately, and archived projects are folded away under <em>Archived</em>. The <strong>+</strong> creates a project.</li>
+  <li><strong>Your name</strong> at the bottom opens the account menu, with Settings, Backup and data, Sync, Agents, the command line and keyboard shortcuts. While <a href="sync.html">Sync</a> is on, a line above it shows when your devices last synced.</li>
+</ul>
+
+<h2>The top bar</h2>
+<ul>
+  <li><strong>Breadcrumbs</strong> show where you are, such as <code>Personal Website › Board</code> or a task key. Each part is a link.</li>
+  <li><strong>Search tasks and ideas</strong> opens the command palette (<kbd>Ctrl+K</kbd>): find a task, jump to a page, or capture a thought. See <a href="search-filters.html">Search and filters</a>.</li>
+  <li><strong>New task</strong> (<kbd>Ctrl+N</kbd>) opens the New task dialog.</li>
+</ul>
+<p>Settings, the keyboard shortcuts list (<kbd>?</kbd>) and the command palette open on top of the current page, so you don't lose your place.</p>
+
+<h2>Narrow and medium windows</h2>
+<p>The layout adapts to the width of the window:</p>
+<ul>
+  <li><strong>Wide (over 1100 px):</strong> the full sidebar, with labels.</li>
+  <li><strong>Medium (720 to 1100 px):</strong> the sidebar shrinks to a column of icons, the icon rail. Hover an icon to see its name. A project's pages show as small icons under it. Press <kbd>Ctrl+\</kbd> to switch between the full sidebar and the rail.</li>
+  <li><strong>Narrow (under 720 px):</strong> the sidebar hides behind the menu button in the top bar (or <kbd>Ctrl+\</kbd>). Boards show one column at a time, tables show each row as a stacked card, and Settings picks its tab from a list at the top.</li>
+</ul>
+<figure class="shot">
+  <a href="../assets/images/screens/width-rail.png"><img src="../assets/images/screens/width-rail.png" alt="NexTaskSpace at medium width, with the icon rail instead of the full sidebar" width="960" height="760" loading="lazy"></a>
+  <figcaption>Medium width: the icon rail.</figcaption>
+</figure>
+<div class="shot-row">
+<figure class="shot shot-tall">
+  <a href="../assets/images/screens/width-narrow.png"><img src="../assets/images/screens/width-narrow.png" alt="NexTaskSpace in a narrow window" width="420" height="820" loading="lazy"></a>
+  <figcaption>A narrow window.</figcaption>
+</figure>
+<figure class="shot shot-tall">
+  <a href="../assets/images/screens/width-narrow-menu.png"><img src="../assets/images/screens/width-narrow-menu.png" alt="The menu open in a narrow window" width="420" height="820" loading="lazy"></a>
+  <figcaption>A narrow window with the menu open.</figcaption>
+</figure>
+</div>
+
+<h2>The main ideas</h2>
+<div class="table-wrap" tabindex="0"><table>
+  <thead><tr><th>Idea</th><th>In short</th><th>More</th></tr></thead>
+  <tbody>
+    <tr><td>Projects and keys</td><td>Each project has a short key, such as <code>WEB</code>. Its tasks are numbered from it: <code>WEB-12</code>.</td><td><a href="projects.html">Projects</a></td></tr>
+    <tr><td>Statuses</td><td>A task moves from Inbox or Backlog to Ready, In progress, Review and Done (or Cancelled).</td><td><a href="task-lifecycle.html">Statuses</a></td></tr>
+    <tr><td>WIP limit</td><td>A cap on tasks In progress across all projects. Going over asks you first.</td><td><a href="boards.html">Boards</a></td></tr>
+    <tr><td>Active project cap</td><td>A cap on how many projects are active. Others wait, paused.</td><td><a href="projects.html">Projects</a></td></tr>
+    <tr><td>Today's focus</td><td>A short list of what you'll do today. Unfinished items carry over.</td><td><a href="today.html">Today</a></td></tr>
+    <tr><td>Inbox and Parking lot</td><td>Where quick ideas land, and where tasks wait without cluttering the board.</td><td><a href="triage.html">Quick capture and Inbox</a></td></tr>
+    <tr><td>History</td><td>Finished work leaves the board each Monday and is kept, week by week.</td><td><a href="history.html">History</a></td></tr>
+  </tbody>
+</table></div>
+<p>For a full list of terms, see the <a href="../reference/terminology.html">Glossary</a>.</p>
+      </article>
+      <nav class="pager" aria-label="Page navigation">
+        <a class="pager-link prev" href="../getting-started/quick-start.html">
+                <span class="pager-dir">← Previous</span>
+                <span class="pager-title">Quick start</span>
+              </a>
+        <a class="pager-link next" href="../user-guide/task-lifecycle.html">
+                <span class="pager-dir">Next →</span>
+                <span class="pager-title">Statuses</span>
+              </a>
+      </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list" id="toc-list"></ul>
+      <div class="toc-more"><a href="https://github.com/smnexstudio/NexTaskSpace/issues/new">Report a problem with this page</a></div>
+    </aside>
+  </div>
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="https://smnexstudio.github.io/index.html"><img src="../assets/images/smnexstudio.svg" alt="" width="28" height="28"><span>SM NexStudio</span></a>
+        <p>Small, open-source apps that keep your data on your own device.</p>
+      </div>
+      <div class="foot-col">
+        <h2>Apps</h2>
+        <a href="https://smnexstudio.github.io/panelglass.html">Panelglass</a>
+        <a href="https://smnexstudio.github.io/memora.html">Memora</a>
+        <a href="https://smnexstudio.github.io/nextaskspace.html">NexTaskSpace</a>
+      </div>
+      <div class="foot-col">
+        <h2>Docs &amp; privacy</h2>
+        <a href="../index.html">NexTaskSpace docs</a>
+        <a href="https://smnexstudio.github.io/panelglass-privacy-policy.html">Panelglass policy</a>
+        <a href="https://smnexstudio.github.io/memora-privacy-policy.html">Memora policy</a>
+      </div>
+      <div class="foot-col">
+        <h2>Contact</h2>
+        <a href="https://github.com/smnexstudio/Panelglass/issues">Panelglass issues</a>
+        <a href="https://github.com/smnexstudio/Memora/issues">Memora issues</a>
+        <a href="https://github.com/smnexstudio/NexTaskSpace/issues">NexTaskSpace issues</a>
+      </div>
+    </div>
+    <div class="foot-base"><span>&copy; 2026 SM NexStudio</span><span>For Android, Windows and Linux. No cookies on this site.</span></div>
+  </footer>
+
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-label="Search documentation" data-open="false">
+    <div class="search-panel">
+      <div class="search-input-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="search-input" class="search-input" type="search" placeholder="Search pages, CLI commands, settings, FAQ…" autocomplete="off">
+        <kbd>Esc</kbd>
+      </div>
+      <div id="search-results" class="search-results" role="listbox"></div>
+    </div>
+  </div>
+
+  <script src="../assets/js/search-index.js"></script>
+  <script src="../assets/js/docs.js"></script>
+</body>
+</html>
