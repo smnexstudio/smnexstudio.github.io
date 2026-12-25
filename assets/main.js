@@ -50,6 +50,26 @@
     d.addEventListener('click', function (e) { if (e.target.closest('a') && !wide.matches) d.open = false; });
   });
 
+  // Promo video: one big play button until it starts, then the browser's own controls
+  document.querySelectorAll('[data-film]').forEach(function (f) {
+    var v = f.querySelector('video');
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'film__play';
+    b.setAttribute('aria-label', 'Play the video');
+    b.innerHTML = '<svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+    v.controls = false;
+    f.appendChild(b);
+    var start = function () { v.controls = true; if (b.parentNode) b.remove(); };
+    v.addEventListener('play', start);
+    b.addEventListener('click', function () {
+      start();
+      v.focus();
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});
+    });
+  });
+
   // Panelglass balloon: flips between the raw line and its translation
   document.querySelectorAll('[data-balloon]').forEach(function (b) {
     var lines = JSON.parse(b.getAttribute('data-balloon'));

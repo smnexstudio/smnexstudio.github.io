@@ -462,3 +462,13 @@ code { font: 500 .85em/1 var(--f-mono); background: var(--surface); border: 1px 
   .hero__art--desk .phone { width: clamp(100px, 26vw, 160px); }
 }
 @media (max-width: 640px) { .shotgrid { grid-template-columns: 1fr; } }
+
+/* ---------- Promo video: a still and a play button; nothing downloads until it's pressed ---------- */
+.film { position: relative; max-width: 960px; border-radius: var(--r-xl); overflow: hidden; background: var(--app-tint); box-shadow: var(--shadow); }
+.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.film__play { position: absolute; right: 4%; bottom: 7%; width: 80px; height: 80px; border: 0; border-radius: 50%; display: grid; place-items: center; cursor: pointer; background: var(--ink); color: var(--on-dark); box-shadow: 0 12px 30px -10px rgb(21 23 28 / .6); transition: transform .2s; }
+.film__play:hover { transform: scale(1.06); }
+.film__play:focus-visible { border-radius: 50%; }
+.film__note { margin: 12px 0 0; color: var(--ink-2); font-size: .9375rem; }
+@media (max-width: 640px) { .film__play { width: 52px; height: 52px; } }
+@media (prefers-reduced-motion: reduce) { .film__play { transition: none; } }
