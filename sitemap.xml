@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://smnexstudio.github.io/panelglass-privacy-policy.html</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://smnexstudio.github.io/nextaskspace-privacy-policy.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://smnexstudio.github.io/nextaskspace/docs/advanced/data-management.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -80,13 +80,13 @@
   </url>
   <url>
     <loc>https://smnexstudio.github.io/nextaskspace/docs/advanced/keyboard-shortcuts.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://smnexstudio.github.io/nextaskspace/docs/cli/commands.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -164,7 +164,7 @@
   </url>
   <url>
     <loc>https://smnexstudio.github.io/nextaskspace/docs/integrations/ai-agents.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -176,7 +176,7 @@
   </url>
   <url>
     <loc>https://smnexstudio.github.io/nextaskspace/docs/integrations/cursor-and-editors.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -224,13 +224,13 @@
   </url>
   <url>
     <loc>https://smnexstudio.github.io/nextaskspace/docs/reference/terminology.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://smnexstudio.github.io/nextaskspace/docs/troubleshooting/ai-agent-issues.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -260,7 +260,7 @@
   </url>
   <url>
     <loc>https://smnexstudio.github.io/nextaskspace/docs/troubleshooting/installation-issues.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -272,7 +272,7 @@
   </url>
   <url>
     <loc>https://smnexstudio.github.io/nextaskspace/docs/user-guide/boards.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -326,7 +326,7 @@
   </url>
   <url>
     <loc>https://smnexstudio.github.io/nextaskspace/docs/user-guide/sync.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -344,7 +344,7 @@
   </url>
   <url>
     <loc>https://smnexstudio.github.io/nextaskspace/docs/user-guide/today.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
